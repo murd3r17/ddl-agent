@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ddl-agent": {
+      "command": "D:\\github\\lab2\\ddl-agent\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "mcp_server.server"],
+      "cwd": "D:\\github\\lab2\\ddl-agent",
+      "env": {
+        "DATA_DIR": "./data"
+      }
+    }
+  }
+}

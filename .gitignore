@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cursor/
+.cursorignore
+*.code-workspace
+data/assignments.json
+data/scheduled_reminders.json
+data/reminders.log
+data/briefings/
+实验报告.md
